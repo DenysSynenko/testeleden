@@ -83,8 +83,7 @@ export const AnimatedLines = ({
         <div key={index} className="overflow-hidden">
           <motion.div
             initial={{ y: "100%", opacity: 0, filter: "blur(4px)" }}
-            whileInView={{ y: 0, opacity: 1, filter: "blur(0px)" }}
-            viewport={{ once: true, margin: "-30px" }}
+            animate={{ y: 0, opacity: 1, filter: "blur(0px)" }}
             transition={{
               duration: 0.7,
               delay: delay + index * 0.12,
